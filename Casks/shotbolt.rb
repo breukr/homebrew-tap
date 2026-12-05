@@ -1,6 +1,6 @@
 cask "shotbolt" do
-  version "1.5.0"
-  sha256 "59eabf857918b1ce120f7464d3f13ea6d46cb98f527a05f104450f63f26f5150"
+  version "1.5.5"
+  sha256 "d5e2a97134752fd5466011b89c90c008701e24972d83c9291e8223ff117e2c83"
 
   url "https://github.com/breukr/shotbolt-releases/releases/download/v#{version}/Shotbolt-#{version}.dmg"
   name "Shotbolt"
